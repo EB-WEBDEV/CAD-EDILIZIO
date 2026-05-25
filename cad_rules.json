@@ -1,0 +1,270 @@
+{
+  "_meta": {
+    "versione": "1.0",
+    "riferimenti": [
+      "DM 5 luglio 1975 (requisiti minimi abitazioni)",
+      "DM 14 giugno 1989 n.236 (accessibilità)",
+      "DPR 380/2001 (Testo Unico Edilizia)",
+      "UNI 10339 (impianti aeraulici)",
+      "Norme igienico-sanitarie regionali tipo"
+    ],
+    "unita": "mm salvo diversa indicazione",
+    "note": "Valori minimi di legge. Verificare sempre il Regolamento Edilizio comunale."
+  },
+
+  "altezze_minime": {
+    "_nota": "Altezze nette interne minime (DM 5/7/1975 art.1)",
+    "locali_abitabili": {
+      "valore_mm": 2700,
+      "valore_m": 2.70,
+      "applicazione": "Soggiorni, camere, cucine abitabili, studi",
+      "deroga_recupero": 2400,
+      "deroga_recupero_nota": "Negli interventi di recupero sottotetti e ristrutturazioni può essere ammessa H min 2.40m previa deroga"
+    },
+    "locali_accessori": {
+      "valore_mm": 2400,
+      "valore_m": 2.40,
+      "applicazione": "Bagni, WC, corridoi, disimpegni, ripostigli, scale interne"
+    },
+    "sottotetti_recupero": {
+      "altezza_media_minima_mm": 2400,
+      "altezza_minima_assoluta_mm": 1500,
+      "nota": "Varia per regione — verificare LR locale"
+    },
+    "garage_cantine": {
+      "valore_mm": 2200,
+      "valore_m": 2.20
+    }
+  },
+
+  "superfici_minime": {
+    "_nota": "Superfici nette minime dei locali (DM 5/7/1975)",
+    "monolocale": {
+      "superficie_mq": 28,
+      "nota": "Per 1 persona. Per 2 persone: 38 mq"
+    },
+    "soggiorno": {
+      "superficie_min_mq": 14,
+      "superficie_consigliata_mq": 20,
+      "larghezza_min_mm": 3000,
+      "nota": "Locale di soggiorno o pranzo"
+    },
+    "cucina_abitabile": {
+      "superficie_min_mq": 9,
+      "larghezza_min_mm": 1800,
+      "nota": "Con posto pranzo. Se solo cottura: 5 mq"
+    },
+    "cucina_angolo": {
+      "superficie_min_mq": 5,
+      "larghezza_min_mm": 1500
+    },
+    "camera_matrimoniale": {
+      "superficie_min_mq": 14,
+      "larghezza_min_mm": 3000
+    },
+    "camera_singola": {
+      "superficie_min_mq": 9,
+      "larghezza_min_mm": 2400
+    },
+    "bagno_principale": {
+      "superficie_min_mq": 4,
+      "larghezza_min_mm": 1400,
+      "dotazione_minima": ["WC", "lavabo", "vasca o doccia"],
+      "nota": "Con vasca: min 1.8x1.4m. Con doccia: min 1.6x1.4m"
+    },
+    "bagno_secondario_wc": {
+      "superficie_min_mq": 2.5,
+      "larghezza_min_mm": 1200,
+      "dotazione_minima": ["WC", "lavabo"]
+    },
+    "corridoio_disimpegno": {
+      "larghezza_min_mm": 1000,
+      "larghezza_consigliata_mm": 1200
+    },
+    "ingresso": {
+      "superficie_min_mq": 2.5,
+      "larghezza_min_mm": 1200
+    },
+    "ripostiglio": {
+      "superficie_min_mq": 1.5,
+      "larghezza_min_mm": 900
+    },
+    "lavanderia": {
+      "superficie_min_mq": 2,
+      "larghezza_min_mm": 1200
+    },
+    "scala_interna": {
+      "larghezza_min_mm": 800,
+      "larghezza_consigliata_mm": 1000,
+      "pedata_min_mm": 250,
+      "alzata_max_mm": 185,
+      "nota": "Rapporto: 2 alzate + 1 pedata = 620-640mm"
+    }
+  },
+
+  "aperture": {
+    "_nota": "Porte e finestre — dimensioni standard e minimi",
+    "porte": {
+      "ingresso_principale": {
+        "luce_min_larghezza_mm": 900,
+        "luce_min_altezza_mm": 2100,
+        "standard_mm": "900x2100 o 1000x2100"
+      },
+      "interna_standard": {
+        "luce_min_larghezza_mm": 700,
+        "luce_min_altezza_mm": 2000,
+        "standard_mm": "700x2000, 800x2000, 900x2000"
+      },
+      "bagno_wc": {
+        "luce_min_larghezza_mm": 600,
+        "luce_min_altezza_mm": 2000,
+        "standard_mm": "600x2000 o 700x2000",
+        "nota": "Preferibile 700mm per accessibilità"
+      },
+      "garage": {
+        "luce_min_larghezza_mm": 2400,
+        "luce_min_altezza_mm": 2100,
+        "standard_doppio_mm": "4800x2100"
+      },
+      "accessibile_DM236": {
+        "luce_min_larghezza_mm": 800,
+        "luce_min_altezza_mm": 2000,
+        "nota": "Obbligatoria per edifici accessibili (DM 236/89)"
+      }
+    },
+    "finestre": {
+      "_nota": "Superficie finestrata minima = 1/8 della superficie del locale (DM 5/7/1975)",
+      "rapporto_aeroilluminante": "1/8 della superficie del pavimento",
+      "rapporto_solo_illuminazione": "1/10 della superficie del pavimento",
+      "davanzale_min_mm": 900,
+      "davanzale_balcone_min_mm": 1000,
+      "standard_residenziale": ["600x1200","900x1200","1200x1400","1200x2200 (portafinestra)"],
+      "portafinestra": {
+        "larghezza_min_mm": 800,
+        "altezza_standard_mm": 2200,
+        "davanzale_mm": 0
+      },
+      "cucina": {
+        "rapporto_min": "1/8",
+        "nota": "La cucina deve avere aerazione diretta verso esterno o cortile aperto"
+      },
+      "bagno": {
+        "note": "Può essere privo di finestra se dotato di ventilazione meccanica (DM 5/7/1975 art.3)",
+        "finestra_min_mq": 0.5,
+        "ventilazione_meccanica_ricambi_ora": 6
+      }
+    }
+  },
+
+  "dotazioni_minime_alloggio": {
+    "_nota": "Requisiti minimi per unità abitativa (DM 5/7/1975)",
+    "per_1_persona": {
+      "superficie_minima_mq": 28,
+      "locali_minimi": ["zona giorno/notte", "cucina o angolo cottura", "bagno"]
+    },
+    "per_2_persone": {
+      "superficie_minima_mq": 38,
+      "locali_minimi": ["soggiorno", "camera", "cucina o angolo cottura", "bagno"]
+    },
+    "per_3_persone": {
+      "superficie_minima_mq": 42,
+      "locali_minimi": ["soggiorno", "2 camere o 1 camera + studio", "cucina", "bagno"]
+    },
+    "per_4_persone": {
+      "superficie_minima_mq": 56,
+      "locali_minimi": ["soggiorno", "2 camere", "cucina", "bagno", "possibilmente 2° WC"]
+    },
+    "ogni_persona_aggiuntiva": {
+      "superficie_aggiuntiva_mq": 9
+    }
+  },
+
+  "spessori_costruttivi": {
+    "_nota": "Spessori tipici dei muri — valori orientativi, variabili per tecnologia costruttiva",
+    "muro_esterno_laterizio": {
+      "spessore_mm": 380,
+      "range_mm": "300-450",
+      "nota": "Blocchi 30cm + cappotto 8-12cm"
+    },
+    "muro_esterno_con_cappotto": {
+      "spessore_mm": 450,
+      "range_mm": "400-500"
+    },
+    "muro_portante_interno": {
+      "spessore_mm": 300,
+      "range_mm": "250-380"
+    },
+    "tramezza_forata": {
+      "spessore_mm": 120,
+      "range_mm": "80-150",
+      "nota": "Mattoni forati 8cm o 12cm con intonaci"
+    },
+    "tramezza_cartongesso": {
+      "spessore_mm": 100,
+      "range_mm": "75-150",
+      "nota": "Singola lastra + intercapedine"
+    },
+    "tramezza_cartongesso_doppia": {
+      "spessore_mm": 150,
+      "range_mm": "125-200",
+      "nota": "Doppia lastra + intercapedine + lana di roccia"
+    },
+    "solaio": {
+      "spessore_mm": 300,
+      "range_mm": "200-350",
+      "nota": "Laterocemento tradizionale"
+    }
+  },
+
+  "accessibilita_DM236": {
+    "_nota": "Requisiti accessibilità DM 236/89 — edifici residenziali nuovi",
+    "corridoio_min_mm": 1000,
+    "corridoio_con_porte_mm": 1200,
+    "porta_min_mm": 800,
+    "spazio_rotazione_carrozzina_mm": 1500,
+    "bagno_accessibile": {
+      "superficie_min_mq": 4.5,
+      "larghezza_min_mm": 1800,
+      "profondita_min_mm": 2500,
+      "spazio_laterale_wc_mm": 800,
+      "nota": "Con spazio manovra carrozzina 1.5x1.5m"
+    },
+    "rampa": {
+      "pendenza_max_percent": 8,
+      "larghezza_min_mm": 1500,
+      "pianerottolo_min_mm": 1500
+    }
+  },
+
+  "distanze_urbanistiche": {
+    "_nota": "Distanze minime orientative — VERIFICARE SEMPRE NRG/PRG comunale",
+    "distanza_confine_min_m": 5,
+    "distanza_tra_fabbricati_min_m": 10,
+    "distanza_strada_min_m": 5,
+    "altezza_max_default_m": 10.5,
+    "nota": "Valori del DM 1444/1968 — ogni comune può derogare nel proprio PRG"
+  },
+
+  "comfort_ambientale": {
+    "illuminazione_naturale_min_lux": 300,
+    "temperatura_invernale_min_gradi": 20,
+    "ricambi_aria_ora_bagno": 6,
+    "ricambi_aria_ora_cucina": 6,
+    "ricambi_aria_ora_soggiorno": 0.5,
+    "indice_luminosita_min": 0.125
+  },
+
+  "suggerimenti_ai": {
+    "_nota": "Queste regole devono essere usate dall'AI assistant per validare e suggerire dimensioni",
+    "istruzioni": [
+      "Quando disegni un locale, verifica sempre che rispetti la superficie minima",
+      "Segnala all'utente se un locale è sotto i minimi di legge",
+      "Usa lo spessore muro esterno 450mm come default",
+      "Usa lo spessore tramezza interna 120mm come default",
+      "Le porte interne standard sono 800x2000mm (luce netta)",
+      "Le finestre devono essere almeno 1/8 della superficie del pavimento",
+      "Per un appartamento da 70mq suggerisci: soggiorno 20mq, cucina 12mq, camera matrimoniale 16mq, camera singola 10mq, bagno 6mq, corridoio/ingresso 6mq",
+      "Controlla sempre che l'altezza minima (2700mm locali abitabili) sia rispettata nei testi"
+    ]
+  }
+}
